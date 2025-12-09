@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #e57b7b;
+    border-radius: 5px;
+}
+
+#courseList li {
+    padding: 8px;
+    background: #95e072;
+    margin-bottom: 6px;
+    border-radius: 4px;
+}
+
+.hidden {
+    display: none;
+}
+
+#noResults {
+    font-weight: bold;
+    color: red;
+}
